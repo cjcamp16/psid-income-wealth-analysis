@@ -7,6 +7,14 @@ recodes demographic variables, and then runs a series of analyses on
 distributions, inequality measures, regression determinants, life-cycle profiles,
 and structural change in the wealth/income relationship.
 
+## Selected results
+
+| Wealth inequality over time | Wealth-to-income ratio |
+|---|---|
+| ![Wealth Gini by year](figures/q2_gini_over_time.png) | ![Median wealth-to-income ratio over time](figures/q1_wir_over_time.png) |
+
+> Wealth is roughly twice as unequal as income (wealth Gini ~0.85 vs income Gini ~0.45), and the median wealth-to-income ratio rose from 1.25 to 2.05 across the panel.
+
 ## What it does
 
 - **Distributions & inequality** — pooled and by-year KDEs of log income and log
