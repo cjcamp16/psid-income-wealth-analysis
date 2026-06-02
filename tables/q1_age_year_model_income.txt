@@ -1,0 +1,31 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             log_income   R-squared:                       0.062
+Model:                            OLS   Adj. R-squared:                  0.062
+Method:                 Least Squares   F-statistic:                     223.6
+Date:                Mon, 23 Mar 2026   Prob (F-statistic):          8.84e-232
+Time:                        16:24:11   Log-Likelihood:                -26475.
+No. Observations:               16859   AIC:                         5.296e+04
+Df Residuals:                   16853   BIC:                         5.301e+04
+Df Model:                           5                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const        450.3499     38.428     11.719      0.000     375.027     525.673
+age          -23.0151      1.689    -13.628      0.000     -26.325     -19.705
+age2           0.2476      0.018     13.780      0.000       0.212       0.283
+year          -0.2202      0.019    -11.467      0.000      -0.258      -0.183
+age_year       0.0115      0.001     13.642      0.000       0.010       0.013
+age2_year     -0.0001   8.98e-06    -13.782      0.000      -0.000      -0.000
+==============================================================================
+Omnibus:                    13932.984   Durbin-Watson:                   1.136
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):           646234.680
+Skew:                          -3.685   Prob(JB):                         0.00
+Kurtosis:                      32.422   Cond. No.                     6.80e+10
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 6.8e+10. This might indicate that there are
+strong multicollinearity or other numerical problems.
