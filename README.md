@@ -17,15 +17,15 @@ and structural change in the wealth/income relationship.
 
 ## What it does
 
-- **Distributions & inequality** — pooled and by-year KDEs of log income and log
+- **Distributions & inequality**: pooled and by-year KDEs of log income and log
   wealth, Gini coefficients, and top-10% shares over time.
-- **Determinants** — OLS regressions of log income / log wealth on age, age²,
+- **Determinants**: OLS regressions of log income / log wealth on age, age²,
   education, race, marital status, and employment, with coefficient trends across
   waves.
-- **Demographics** — income and wealth gaps by race, education, and marital status
+- **Demographics**: income and wealth gaps by race, education, and marital status
   over time.
-- **Life-cycle dynamics** — age profiles of income and wealth by survey year.
-- **Structural change** — analysis of the wealth-to-income ratio (WIR) and its
+- **Life-cycle dynamics**: age profiles of income and wealth by survey year.
+- **Structural change**: analysis of the wealth-to-income ratio (WIR) and its
   breaks over time.
 
 Outputs are written to `tables/` (CSV summaries and regression coefficients) and
